@@ -1,0 +1,3 @@
+Hi, my name is Pradyot,
+I live in a cave
+I hade no better things to do Hence I started learning Rust.
