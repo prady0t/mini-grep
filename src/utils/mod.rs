@@ -44,3 +44,7 @@ impl<'a> minigrep_file<'a> {
         }
     }
 }
+
+pub fn search<'a>(query: &str, contents: &'a str) -> Vec<&'a str> {
+    unimplemented!();
+}
